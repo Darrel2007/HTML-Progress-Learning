@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hidup Sehat</title>
+</head>
+<body>
+    <header>
+        <h1>Hidup Sehat</h1>
+        <img src="c:\Users\ACER NITRO\Downloads\Healthy New Year's Resolution Ideas And Tips for Achieving Them.jpg" alt="Hidup sehat" width="200">
+        <p>Cegah penyakit dan lindungi masa depan, Hidup sehat wajib dilestarikan</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="file:///C:/Users/ACER%20NITRO/Documents/Pemogramman/HTML%20Program/tes.html">Beranda</a></li>
+            <li><a href="https://www.halodoc.com/kesehatan/hidup-sehat">Artikel</a></li>
+            <li><a href="https://www.bola.com/ragam/read/5529345/40-kata-kata-motivasi-semangat-menjalani-hidup-sehat">Motivasi</a></li>
+        </ul>
+    </nav>
+    <main>
+        <article>
+            <h2>Tips-tips Hidup Sehat</h2>
+            
+            <section>
+                <h3>1. Makan makanan bergizi</h3>
+                <p>Mengonsumsi makanan sehat seperti sayur, buah, protein, dan karbohidrat 
+                    <br>
+                    seimbang membantu tubuh mendapatkan nutrisi yang dibutuhkan untuk berfungsi dengan baik dan menjaga daya tahan tubuh.</p>
+            </section>
+
+            <section>
+                <h3>2. Rutin berolahraga</h3>
+                <p> Olahraga secara teratur (misalnya jalan kaki, lari, atau bersepeda) dapat meningkatkan 
+                    <br>
+                    kebugaran, menjaga berat badan, dan membuat tubuh lebih kuat serta tidak mudah sakit.</p>
+            </section>
+
+            <section>
+                <h3>3. Istirahat yang cukup</h3>
+                <p>Tidur yang cukup (sekitar 7&ndash;8 jam per hari) penting untuk memulihkan energi, 
+                    <br>
+                    memperbaiki sel tubuh, dan menjaga kesehatan mental.</p>
+            </section>
+
+            <section>
+                <h3>4. Minum air yang cukup</h3>
+                <p>Tubuh membutuhkan air untuk menjaga keseimbangan cairan, membantu pencernaan, dan mengeluarkan racun. 
+                    <br>
+                    Disarankan minum sekitar 8 gelas per hari.</p>
+            </section>
+
+            <section>
+                <h3>5. Menjaga kebersihan diri dan lingkungan</h3>
+                <p>Mencuci tangan, mandi secara teratur, serta menjaga lingkungan tetap bersih
+                    <br>
+                    dapat mencegah penyakit dan membuat hidup lebih nyaman.</p>
+            </section>
+
+        </article>
+
+        <aside>
+            <h4>Alasan Hidup Sehat : </h4>
+            <ul>
+                <li><a href="https://www.inspireall.com/reasons-to-be-healthly/">Mengapa orang Hidup sehat</a></li>
+                <li><a href="https://www.halodoc.com/artikel/ini-efek-gaya-hidup-tidak-sehat-pada-kesehatan">Dampak tidak hidup Sehat</a></li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy;Hidup sehat 2026</p>
+    </footer>
+</body>
+
+</html>
